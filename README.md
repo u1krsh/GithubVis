@@ -1,16 +1,58 @@
-# React + Vite
+# GitHub 3D Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A stunning 3D visualization of GitHub contribution graphs. Turn your coding activity into a vibrant cityscape!
 
-Currently, two official plugins are available:
+![GitHub 3D Visualizer Demo](public/demo-screenshot.png)
+*(Note: You may want to add a screenshot here)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- **3D City Generation**: Visualizes your GitHub contribution data as a 3D city where each building represents a day's activity.
+- **Interactive View**: Fully interactive 3D scene with orbit controls (zoom, pan, rotate).
+- **Theme Support**: Toggle between Light and Dark modes to suit your preference.
+- **Image Export**: Download high-quality PNG images of your contribution city.
+- **Real-time Data**: Fetches live data from GitHub using the [GitHub Contributions API](https://github-contributions-api.jogruber.de/).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **[React](https://react.dev/)**: UI library for building the interface.
+- **[Vite](https://vitejs.dev/)**: Next Generation Frontend Tooling.
+- **[Three.js](https://threejs.org/)**: JavaScript 3D library.
+- **[@react-three/fiber](https://docs.pmnd.rs/react-three-fiber)**: React renderer for Three.js.
+- **[@react-three/drei](https://github.com/pmndrs/drei)**: Useful helpers for react-three-fiber.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Installation
+
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/yourusername/githubvis.git
+    cd githubvis
+    ```
+
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
+
+## 🏃‍♂️ Usage
+
+1.  **Start the development server**
+    ```bash
+    npm run dev
+    ```
+
+2.  **Open in browser**
+    Navigate to `http://localhost:5173` (or the URL shown in your terminal).
+
+3.  **Generate City**
+    - Enter a GitHub username (e.g., `torvalds`, `gaearon`).
+    - Press **Enter** or click **Generate**.
+    - Explore your contribution city!
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📄 License
+
+This project is licensed under the MIT License.
