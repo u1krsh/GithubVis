@@ -1,0 +1,137 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Default Dark Theme Variables */
+  --bg-gradient-start: #161b22;
+  --bg-gradient-end: #0d1117;
+  --text-color: rgba(255, 255, 255, 0.87);
+  --panel-bg: rgba(22, 27, 34, 0.7);
+  --panel-border: rgba(48, 54, 61, 0.7);
+  --input-bg: #0d1117;
+  --input-border: #30363d;
+  --input-text: #c9d1d9;
+  --input-focus: #58a6ff;
+  --button-bg: #238636;
+  --button-hover: #2ea043;
+  --button-text: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.37);
+}
+
+/* Light Theme Overrides */
+[data-theme='light'] {
+  --bg-gradient-start: #f6f8fa;
+  --bg-gradient-end: #ffffff;
+  --text-color: #24292f;
+  --panel-bg: rgba(255, 255, 255, 0.7);
+  --panel-border: rgba(208, 215, 222, 0.7);
+  --input-bg: #ffffff;
+  --input-border: #d0d7de;
+  --input-text: #24292f;
+  --input-focus: #0969da;
+  --button-bg: #1f883d;
+  --button-hover: #1a7f37;
+  --button-text: #ffffff;
+  --shadow-color: rgba(140, 149, 159, 0.2);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 10%, var(--bg-gradient-start), var(--bg-gradient-end));
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.glass-panel {
+  background: var(--panel-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px 0 var(--shadow-color);
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+input {
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  color: var(--input-text);
+  outline: none;
+  transition: border-color 0.25s, background 0.3s, color 0.3s;
+}
+
+input:focus {
+  border-color: var(--input-focus);
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  color: var(--text-color);
+  padding: 0.5rem;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--panel-bg);
+}
